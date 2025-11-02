@@ -1,0 +1,13 @@
+.homepage {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full screen height */
+}
+
+.home {
+  padding: 3rem 4rem;
+}
+
+.home-footer {
+  margin-top: auto; /* pushes footer to the bottom */
+}

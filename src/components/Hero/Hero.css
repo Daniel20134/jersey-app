@@ -1,0 +1,116 @@
+.hero {
+    margin-top: 30px;
+}
+
+.hero-heading {
+    font-size: 100px;
+    min-width: 90%;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.hero-subheading {
+    margin-top: 5px;
+    font-size: 20px;
+    font-weight: normal;
+    max-width: 70%;
+}
+
+.hero-jersey {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 30px;
+    margin-top: 30px;
+}
+
+.jersey-shirt {
+    position: relative;
+}
+
+.add {
+    position: absolute;
+    right: 15px;
+    bottom: 70px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+}
+
+
+.hero-item-counter {
+    position: absolute;
+    right: 15px;
+    bottom: 70px;
+}
+
+.hero-item-counter .item-counter {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* .item-counter p {
+    font-size: 20px;
+} */
+
+.hero-item-counter .minus {
+    color: white;
+    background-color: red;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.hero-item-counter .plus {
+    color: white;
+    background-color: green;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+
+.jersey-shirt img {
+    width: 100%;
+    /* take full width of the grid cell */
+    height: auto;
+    /* keep aspect ratio */
+    max-height: 350px;
+    /* optional: prevent very tall images */
+    object-fit: cover;
+    /* crop neatly if sizes differ */
+    border-radius: 10px;
+    /* make it modern */
+}
+
+
+@media (max-width : 1000px) {
+    .hero-heading {
+        font-size: 30px;
+        min-width: 90%;
+    }
+
+    .hero-subheading {
+        font-size: 15px;
+    }
+}

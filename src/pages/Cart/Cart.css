@@ -1,0 +1,13 @@
+.cart {
+    display: flex;
+   flex-direction: column;
+   min-height: 100vh;
+}
+
+.cart-page {
+    padding: 3rem 4rem;
+}
+
+/* .cart-footer {
+    margin-top: auto;
+} */

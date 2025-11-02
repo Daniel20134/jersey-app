@@ -1,0 +1,126 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    }
+
+
+
+
+
+.navbar-first h2 {
+    color: black;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.navbar-second {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  cursor: pointer;
+  color: black;
+}
+
+
+
+.navbar-second li {
+    font-size: 20px;
+}
+
+.navbar-second li:hover {
+    color: gray;
+}
+
+.navbar-third {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar-icon {
+    display: flex;
+    gap: 10px;
+}
+
+
+.cart-icon {
+    position: relative;
+}
+
+.red-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    position: absolute;
+    bottom: 20px;
+    left: 10px;
+   }
+
+
+.navbar-third button {
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+
+.navbar-third button:hover {
+    color: black;
+    background-color: gray;
+}
+
+
+@media (max-width : 600px) {
+   
+      .navbar-first h2{
+        font-size: 20px;
+      }
+
+    .navbar-icon  {
+        display: none;
+    }
+
+ 
+
+    .navbar-third button {
+        justify-content: end;
+        white-space: nowrap;
+    }
+
+    .navbar-first h2{
+        white-space: nowrap;
+    }
+}
+
+@media (max-width : 1000px ) {
+    .navbar-second {
+        display: none;
+    }
+
+      .navbar-icon  {
+        display: none;
+    }
+
+
+  
+}
+

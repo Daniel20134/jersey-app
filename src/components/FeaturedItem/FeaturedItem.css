@@ -1,0 +1,75 @@
+.featured-item-card {
+    position: relative;
+}
+
+
+.featured-item-card img {
+    width: 100%;
+
+    height: 400px;
+
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+.add-icon {
+    position: absolute;
+    right: 1px;
+    bottom: 50px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+
+}
+
+
+.hero-item-counter-icon {
+    position: absolute;
+    right: 15px;
+    bottom: 70px;
+}
+
+.hero-item-counter-icon .item-counter-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* .item-counter p {
+    font-size: 20px;
+} */
+
+.item-counter-icon .minus-icon {
+    color: white;
+    background-color: red;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.item-counter-icon .plus-icon {
+    color: white;
+    background-color: green;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}

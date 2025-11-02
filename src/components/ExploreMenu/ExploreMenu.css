@@ -1,0 +1,59 @@
+.menu h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.menu-clubs {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 20px;
+    overflow-x: scroll;
+}
+
+.menu-clubs::-webkit-scrollbar {
+  display: none;   /* Chrome, Safari */
+}
+
+.menu_club {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu_club-logo{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+     display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu_club-logo.active {
+       border: 5px solid lightcoral;
+}
+
+.menu_club-logo img {
+    max-width: 90%;
+    max-height: 90%;
+    height: auto;
+    object-fit: contain;
+    padding: 10px;
+    }
+
+ .menu_club-name {
+     display: flex;
+    align-items: center;
+    justify-content: center;
+ }   
+
+ @media (max-width:768px) {
+    .menu h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: black;
+}
+ }

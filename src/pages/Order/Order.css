@@ -1,0 +1,13 @@
+.order-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full screen height */
+}
+
+.order {
+  padding: 3rem 4rem;
+}
+
+.order-footer {
+  margin-top: auto; /* pushes footer to the bottom */
+}
